@@ -4,3 +4,13 @@ venv/
 __pycache__/
 .ipynb_checkpoints/
 *.zip
+C3_Image_Captioning/data/*
+!C3_Image_Captioning/data/README.md
+*.npy
+*.pt
+*.pth
+C3_Image_Captioning/data/Images/
+C3_Image_Captioning/data/captions.txt
+*.npy
+*.pt
+*.pth
